@@ -158,9 +158,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
     <h1>Climate-controlled storage in the Heber Valley at <em>competitively low prices</em>.</h1>
     <p class="lead">Every unit is indoor and climate-controlled. Pick your size, see the price, and rent online in a few minutes.</p>
     <div class="priceboard" aria-label="Monthly prices">
-      <a class="pb rent" href="https://www.nicosecurestorage.com/pages/rent"><span class="s">8x5</span><span class="p">$35<small>/mo</small></span></a>
       <a class="pb rent" href="https://www.nicosecurestorage.com/pages/rent"><span class="s">8x6</span><span class="p">$42<small>/mo</small></span></a>
       <a class="pb rent" href="https://www.nicosecurestorage.com/pages/rent"><span class="s">10x5</span><span class="p">$45<small>/mo</small></span></a>
+      <a class="pb rent" href="https://www.nicosecurestorage.com/pages/rent"><span class="s">8x8</span><span class="p">$55<small>/mo</small></span></a>
       <a class="pb rent hot" href="https://www.nicosecurestorage.com/pages/rent"><span class="s">10x10</span><span class="p">$65<small>/mo</small></span></a>
     </div>
     <p class="pb-note"><b>No deposit.</b> Every rental includes a protection plan from $12/mo, or use your own insurance.</p>
@@ -254,7 +254,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
         <a class="btn rent" href="https://www.nicosecurestorage.com/pages/rent">Rent a 16x10</a>
       </div>
     </div>
-    <p class="more">Need something else? Small units start at <b>$35/month</b> and large 22x10 units are <b>$249/month</b>. <a class="rent" href="https://www.nicosecurestorage.com/pages/rent">See every size →</a></p>
+    <p class="more">Need something else? Small units start at <b>$42/month</b> and large 22x10 units are <b>$249/month</b>. <a class="rent" href="https://www.nicosecurestorage.com/pages/rent">See every size →</a></p>
   </div>
 </section>
 
@@ -318,7 +318,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
   var dresserV = function (x, y) { return ["Dresser", x, y, 1.7, 4]; };
   var base10 = [Q(0.3, 0.3), sofaV(6.7, 0.3), ["Dresser", 0.3, 7.4, 4, 1.7]].concat(row(7.6, [4.6, 6.1, 7.6]));
   var sizes = [
-    { g: "Small", s: "8x5", w: 8, d: 5, p: 35, fits: "Boxes, a shelving unit, holiday decorations and seasonal gear.", items: [shelf(0.3, 0.3)].concat(row(2.9, [0.3, 1.9, 3.5, 5.1]), [B(6.4, 0.5)]) },
     { g: "Small", s: "8x6", w: 8, d: 6, p: 42, fits: "Shelving and boxes, plus seasonal gear or a small apartment's extras.", items: [shelf(0.3, 0.3), B(6.5, 0.3)].concat(row(2.4, [0.3, 1.9, 3.5, 5.1, 6.5]), row(4.2, [0.3, 1.9, 3.5])) },
     { g: "Small", s: "10x5", w: 10, d: 5, p: 45, fits: "A sofa or mattress set, plus boxes and small items. Good for a dorm or studio.", items: [sofaH(0.3, 0.3), ["Boxes", 7.6, 0.3, 2.1, 2.1]].concat(row(3.45, [0.3, 1.8, 3.3, 4.8, 7.6])) },
     { g: "Small", s: "11x5", w: 11, d: 5, p: 49, fits: "A sofa plus plenty of boxes. Good for a dorm or studio.", items: [sofaH(0.3, 0.3)].concat(row(3.45, [0.3, 1.8, 3.3, 4.8, 6.2]), col(7.6, [0.3, 1.8, 3.45]), col(9.1, [0.3, 1.8, 3.45])) },
@@ -326,7 +325,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
     { g: "Small", s: "8x8", w: 8, d: 8, p: 55, fits: "A bed set, boxes and small furniture. Good for a studio.", items: [Q(0.3, 0.3)].concat(col(5.6, [0.3, 1.8, 3.3, 4.8, 6.3])) },
     { g: "Small", s: "11x6", w: 11, d: 6, p: 57, fits: "A sofa, a dresser and plenty of boxes.", items: [sofaH(0.3, 0.3), dresserV(7.6, 0.3)].concat(row(3.5, [0.3, 1.8, 3.3, 4.8, 6.2]), col(9.5, [0.3, 1.8, 3.3]), [B(7.6, 4.5)]) },
     { g: "Medium", s: "11x7", w: 11, d: 7, p: 59, fits: "A bed set, a dresser and a stack of boxes.", items: [Q(0.3, 0.3), dresserV(5.6, 0.3), B(5.6, 4.6)].concat(col(7.6, [0.3, 1.8, 3.3, 4.8]), col(9.1, [0.3, 1.8, 3.3, 4.8])) },
-    { g: "Medium", s: "10x8", w: 10, d: 8, p: 62, fits: "A sofa, a dresser and boxes. Good for a small apartment.", items: [sofaH(0.3, 0.3), ["Dresser", 0.3, 3.6, 4, 1.7]].concat(row(3.8, [4.6, 6.1]), row(5.8, [0.3, 1.8, 3.3, 4.8, 6.2]), col(7.6, [0.3, 1.8, 3.8, 5.8])) },
     { g: "Medium", s: "11x7.5", w: 11, d: 7.5, p: 64, fits: "A queen bed, a sofa and boxes.", items: [Q(0.3, 0.3), sofaV(5.6, 0.3)].concat(col(8.9, [0.3, 1.8, 3.3, 4.8])) },
     { g: "Medium", s: "10x10", w: 10, d: 10, p: 65, fits: "About a one-bedroom apartment: bed, sofa, dresser and boxes.", items: base10 },
     { g: "Medium", s: "11x10", w: 11, d: 10, p: 72, fits: "About a one-bedroom apartment, with a little extra room.", items: base10.concat([B(9.1, 7.6)]) },
